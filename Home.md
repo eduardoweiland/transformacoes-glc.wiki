@@ -17,9 +17,7 @@ A implementação de toda a lógica da aplicação é feita dentro dos arquivos 
 
 ## Instalando o Software
 
-Para ser possível instalar o software é necessário que o sistema já possua instalado algumas dependências. É **IMPOSSÍVEL EXECUTAR O SOFTWARE** se essas dependências não estiverem presentes. Caso seja inviável a configuração desses _softwares_ no computador, é disponibilizada uma [versão _online_](http://eduardoweiland.github.io/transformacoes-glc/) * da ferramenta cujo funcionamento é igual ao que seria obtido seguindo os passos descritos a seguir.
-
-\* Ainda não publicado
+Para ser possível instalar o software é necessário que o sistema já possua instalado algumas dependências. É **IMPOSSÍVEL EXECUTAR O SOFTWARE** se essas dependências não estiverem presentes. Caso seja inviável a configuração desses _softwares_ no computador, é disponibilizada uma [versão _online_](http://eduardoweiland.github.io/transformacoes-glc/) da ferramenta cujo funcionamento é igual ao que seria obtido seguindo os passos descritos a seguir.
 
 ### Requisitos
 
