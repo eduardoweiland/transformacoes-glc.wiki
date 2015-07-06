@@ -14,7 +14,7 @@ O código fonte da **implementação** do software está dentro da pasta app na 
 
 Dentro da pasta **app** existe um arquivo inicial chamado **index.html**. Este arquivo define o _layout_ do aplicativo, apenas. Nenhum lógica é implementada nesse arquivo. Um subdiretório de **app** é o **css**, que contém apenas um arquivo de personalização do _layout_, e também não possui nenhuma lógica dentro deste arquivo.
 
-A implementação de toda a lógica da aplicação é feita dentro dos arquivos que estão no subdiretório **js**. Alguns deles não implementam a lógica da tarefa especificada no trabalho, mas apenas lógicas auxiliares (por exemplo, abrir e salvar arquivos e manipulação dos campos de entrada da gramática). Os arquivos **irrelevantes** para a tarefa especificada são: _app.js_, _ko-tagsinput.js_, _main.js_ e _utils.js_.
+A implementação de toda a lógica da aplicação é feita dentro dos arquivos que estão no subdiretório **js**. Alguns deles não implementam a lógica da tarefa especificada no trabalho, mas apenas lógicas auxiliares (por exemplo, abrir e salvar arquivos e manipulação dos campos de entrada da gramática). Os únicos arquivos **relevantes** para a tarefa especificada são: _grammar.js_, _productionrule.js_ e _transformations.js_.
 
 ## Instalando o Software
 
