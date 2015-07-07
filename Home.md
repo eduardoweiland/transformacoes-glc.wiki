@@ -26,3 +26,7 @@ Para ser possível instalar o software é necessário que o sistema já possua i
   * Tutorial: http://www.superdownloads.com.br/materias/6956-instalando-servidor-apache-no-windows-linux.htm
 * [NodeJS](https://nodejs.org/) instalado no sistema.
   * Tutorial: http://udgwebdev.com/node-js-para-leigos-instalacao-e-configuracao/
+
+### Instalação
+
+A maneira mais fácil de instalar o software é apenas baixar a versão com todas as dependências instaladas (branch gh-pages). Tendo esses arquivos baixados e descompactos, basta colocá-los dentro da pasta do servidor web (localização depende da instalação) e acessar o caminho **/app** no caminho de instalação do software.
